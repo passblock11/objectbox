@@ -1,0 +1,26 @@
+# secrets & local state — never commit
+.env
+.env.*
+!.env.example
+storage/
+data/
+*.sqlite*
+
+# build output
+node_modules/
+dist/
+.next/
+*.tsbuildinfo
+next-env.d.ts
+
+# package managers: npm is the supported one (the Dockerfiles use package-lock.json)
+pnpm-lock.yaml
+yarn.lock
+
+# editor / OS / tooling
+.DS_Store
+.vscode/
+.idea/
+.claude/
+.agents/
+web/AGENTS.md
